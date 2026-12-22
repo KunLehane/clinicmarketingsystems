@@ -6,35 +6,35 @@
 .ais h1 em {color:#81efcd;font-style:normal}
 .ais h1 {color:white;font-size:clamp(2.55rem,5.25vw,4.7rem);line-height:1.03;letter-spacing:-.043em;margin-bottom:24px}
 .ais h1 em {display:block}
-.ais-hero p {color:#dee7ef;font-size:1.13rem;max-width:49ch;margin-bottom:30px}
+.ais-hero p {color:#e7e7e7;font-size:1.13rem;max-width:49ch;margin-bottom:30px}
 .ais-hero .btn {background:#81efcd;color:#103530;border-radius:9px;gap:20px}
 .ais-hero .btn:hover {background:#acf6df}
-.ais-hero small {display:block;margin-top:14px;color:#d0dde4}
-.ais-panel {background:white;color:#192637;padding:clamp(17px,2.4vw,36px);border-radius:22px;box-shadow:0 24px 70px #0003,0 0 0 7px #ffffff12;font-size:.9rem;min-width:0}
+.ais-hero small {display:block;margin-top:14px;color:#dddddd}
+.ais-panel {background:white;color:#262626;padding:clamp(17px,2.4vw,36px);border-radius:22px;box-shadow:0 24px 70px #0003,0 0 0 7px #ffffff12;font-size:.9rem;min-width:0}
 .ais-top {display:flex;align-items:center;justify-content:space-between;font:600 clamp(1.1rem,2vw,1.5rem) var(--display)}
 .ais-top span {font:700 .72rem var(--sans);color:#10624c;background:#ddf7ee;padding:6px 10px;border-radius:20px}
-.ais-tabs {display:flex;padding:4px;background:#edf2f5;border-radius:10px;margin:21px 0}
-.ais-tabs button {flex:1;background:none;color:#536072;border:0;border-radius:7px;cursor:pointer;padding:10px 0;font:700 clamp(.73rem,1.3vw,.9rem) var(--sans)}
-.ais-tabs button[aria-pressed=true] {background:white;color:#075b48;box-shadow:0 2px 6px #0e22361a}
+.ais-tabs {display:flex;padding:4px;background:#f2f2f2;border-radius:10px;margin:21px 0}
+.ais-tabs button {flex:1;background:none;color:#606060;border:0;border-radius:7px;cursor:pointer;padding:10px 0;font:700 clamp(.73rem,1.3vw,.9rem) var(--sans)}
+.ais-tabs button[aria-pressed=true] {background:white;color:#075b48;box-shadow:0 2px 6px #2222221a}
 .ais svg {width:24px;flex-shrink:0;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-.ais-query {display:flex;align-items:center;gap:12px;font-weight:600;border-bottom:1px solid #dfe7ea;padding-bottom:20px}
-.ais-caption {color:#58687a;font-size:.7rem;margin:20px 0 10px}
+.ais-query {display:flex;align-items:center;gap:12px;font-weight:600;border-bottom:1px solid #e7e7e7;padding-bottom:20px}
+.ais-caption {color:#686868;font-size:.7rem;margin:20px 0 10px}
 .ais-bar {display:grid;grid-template-columns:6em 1fr 3em;align-items:center;gap:10px;margin:12px 0;font-size:.86rem}
 .ais-bar b {text-align:right}
-.ais-bar i {background:#eef2f6;border-radius:8px;overflow:hidden}
-.ais-bar i:before {content:"";display:block;width:var(--score);height:10px;background:#a0b1c7;border-radius:8px}
+.ais-bar i {background:#f2f2f2;border-radius:8px;overflow:hidden}
+.ais-bar i:before {content:"";display:block;width:var(--score);height:10px;background:#b1b1b1;border-radius:8px}
 .ais-caption + .ais-bar {font-weight:700;color:#07634d}
 .ais-caption + .ais-bar i:before {background:#10a17e}
 .ais-tip {margin-top:22px;padding:15px 18px;border-radius:10px;background:#eff9f6;line-height:1.55;color:#245449}
 .ais-tip strong {display:block;color:#09644d;margin-bottom:3px}
 .ais h2 {max-width:28ch;font-size:clamp(2rem,3.3vw,3rem);letter-spacing:-.035em}
 .ais-steps {align-items:start;margin-top:40px}
-.ais-steps svg {width:76px;height:76px;padding:9px;color:#103c42;stroke-width:2.4;background:linear-gradient(145deg,#eefdf9,#c8f4e8);border:1px solid #b5ebdc;border-radius:20px;margin-bottom:16px;box-shadow:inset 0 2px 2px #fff,0 5px 12px #1050440c}
+.ais-steps svg {width:76px;height:76px;padding:9px;color:#3c3c3c;stroke-width:2.4;background:linear-gradient(145deg,#eefdf9,#c8f4e8);border:1px solid #b5ebdc;border-radius:20px;margin-bottom:16px;box-shadow:inset 0 2px 2px #fff,0 5px 12px #1050440c}
 .ais-steps p,.ais-faq p {color:var(--muted);margin:0}
 .ais #enquire {background:var(--surface);scroll-margin-top:70px}
 .ais-price {font:700 2.5rem var(--display);margin-top:30px}
 .ais-price small {font:500 1rem var(--sans)}
-.ais form {background:var(--bg);border-radius:18px;padding:clamp(20px,3vw,40px);box-shadow:0 10px 30px #152b3910}
+.ais form {background:var(--bg);border-radius:18px;padding:clamp(20px,3vw,40px);box-shadow:0 10px 30px #2b2b2b10}
 .ais-faq {max-width:880px}
 .ais-faq details {padding:20px 0;border-bottom:1px solid var(--line)}
 .ais-faq summary {cursor:pointer;font-weight:700}
