@@ -1,10 +1,12 @@
 // Zero-dependency static build. Wraps each page body in the shared layout,
 // adds JSON-LD, writes dist/, sitemap.xml and robots.txt.
+import { createHash } from 'node:crypto';
 import fs from 'node:fs/promises';
 import { withContent } from './content.mjs';
 import path from 'node:path';
 import { SITE_URL, SITE_NAME, CONTACT_EMAIL, BOOK_CALL_URL, ARTICLE_DATE } from './src/config.mjs';
 
+const cssVersion = createHash('sha256').update(await fs.readFile('public/site.css')).digest('hex').slice(0, 12);
 const pages = await withContent(JSON.parse(await fs.readFile('src/pages.json', 'utf8')));
 for (const p of pages.filter(p => p.generated)) {
   p.type = p.kind;
@@ -131,7 +133,7 @@ ${robots}<meta property="og:type" content="${p.article || p.kind === 'post' ? 'a
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="${FONTS}">
-<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/site.css?v=${cssVersion}">
 <script src="/site.js" defer></script>
 ${ld}
 </head>
