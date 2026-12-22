@@ -565,3 +565,18 @@ strong { font-weight: 600; }
 .case-card h3 { margin: 0; }
 .case-card p { margin: 0; color: var(--muted); }
 .case-card .result-figure { margin: 6px 0 0; }
+
+/* Photography alongside service introductions */
+.clinic-pair { display:grid; align-items:center; gap:30px; }
+.clinic-photo { display:block; width:100%; height:auto; aspect-ratio:3/2; object-fit:cover; border-radius:18px; box-shadow:0 12px 30px #102e3614; }
+.clinic-intro { margin-bottom:44px; }
+.clinic-intro .section-head { margin:0; }
+@media (max-width:899px) {
+  .clinic-pair { max-width:720px; margin-inline:auto; }
+}
+@media (min-width:900px) {
+  .clinic-pair { grid-template-columns:1.08fr 1fr; gap:clamp(36px,5vw,70px); }
+  .clinic-photo { aspect-ratio:4/3; }
+  .clinic-intro .clinic-photo { aspect-ratio:2/1; }
+  .clinic-pair h1 { text-wrap:balance; }
+}
