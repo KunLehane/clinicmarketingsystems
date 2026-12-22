@@ -1,7 +1,7 @@
 /* Clinic Marketing Systems: one stylesheet, mobile first.
    Identity: Soft Black, Fresh Green accent, Booking Green actions on light
    backgrounds and Fresh Green actions on black. Inter for headings,
-   menu and body, JetBrains Mono for data and metrics.
+   menu and body.
    Signage yellow is for review stars and the focus ring only. */
 :root {
   --bg: #ffffff;
@@ -28,7 +28,7 @@
   --ice: #e8e8e8;
   --display: 'Inter', system-ui, sans-serif;
   --sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-  --mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+  --mono: var(--sans);
   --max: 1200px;
   --gutter: 20px;
   color-scheme: light;
@@ -357,7 +357,7 @@ strong { font-weight: 600; }
 .prose h3 { margin-top: 1.6em; }
 .prose ul, .prose ol { margin: 0 0 1.2em; }
 .prose li { margin-bottom: .5em; }
-.prose code { font: .88em var(--mono); background: var(--surface); padding: 2px 6px; border-radius: 3px; border: 1px solid var(--line); word-break: break-word; }
+.prose code { font: .88em ui-monospace, Menlo, Consolas, monospace; background: var(--surface); padding: 2px 6px; border-radius: 3px; border: 1px solid var(--line); word-break: break-word; }
 .callout { border-left: 3px solid var(--primary); background: var(--surface); padding: 18px 22px; margin: 28px 0; font-size: 1rem; }
 .callout p:last-child { margin-bottom: 0; }
 .article-foot { margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--line); }
@@ -493,7 +493,7 @@ strong { font-weight: 600; }
 @media (min-width: 1080px) { .results-grid { grid-template-columns: repeat(3, 1fr); } }
 .result-card { margin: 0; background: var(--bg); border: 1px solid var(--line); border-top: 4px solid #0b5d4b; border-radius: 8px; padding: 22px; }
 .result-type { font: 500 .74rem var(--mono); text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin-bottom: 10px; }
-.result-figure { font: 500 1.75rem/1.2 var(--mono); color: var(--ink); margin-bottom: 6px; }
+.result-figure { font: 700 1.75rem/1.2 var(--mono); color: var(--ink); margin-bottom: 6px; }
 .result-label { font-weight: 600; margin-bottom: 10px; }
 .result-work, .result-client { color: var(--muted); font-size: .95rem; margin: 0; }
 .result-client { margin-top: 8px; font-style: italic; }
@@ -548,7 +548,7 @@ strong { font-weight: 600; }
 .case-panel-name { font: 500 .74rem/1 var(--mono); text-transform: uppercase; letter-spacing: .08em; color: var(--mint); }
 .case-panel dl { margin: 0; display: grid; gap: 18px; }
 .case-panel dl div { border-top: 1px solid rgba(255, 255, 255, .12); padding-top: 16px; }
-.case-panel dt { font: 500 clamp(1.7rem, 4vw, 2.2rem)/1.1 var(--mono); color: #fff; }
+.case-panel dt { font: 700 clamp(1.7rem, 4vw, 2.2rem)/1.1 var(--mono); color: #fff; }
 .case-panel dd { margin: 6px 0 0; font-size: .95rem; }
 .case-cards { display: grid; gap: 18px; }
 @media (min-width: 820px) { .case-cards { grid-template-columns: repeat(3, 1fr); } }
