@@ -11,7 +11,7 @@
     "file": "services.html",
     "type": "page",
     "title": "Clinic Marketing Services | Clinic Marketing Systems",
-    "description": "The four parts of a clinic marketing system: a fast website, local SEO, Google Ads with real tracking, and booking tracking tied to your booking software.",
+    "description": "Explore websites, local SEO, AI search visibility, Google Ads and booking tracking for clinics in Ireland.",
     "crumbs": [],
     "crumbName": "Services"
   },
@@ -49,6 +49,24 @@
     "service": {
       "name": "Local SEO and Google Business Profile management",
       "serviceType": "Local search engine optimisation for clinics"
+    }
+  },
+  {
+    "path": "/ai-search-visibility-for-clinics/",
+    "file": "services/ai-search.html",
+    "type": "service",
+    "title": "AI Search Visibility for Clinics in Ireland",
+    "description": "See when ChatGPT, Gemini and Perplexity mention your clinic. Track local competitors and improve treatment pages with our €249 monthly retainer add-on.",
+    "crumbs": [
+      [
+        "Services",
+        "/services/"
+      ]
+    ],
+    "crumbName": "AI search visibility",
+    "service": {
+      "name": "AI search visibility for clinics",
+      "serviceType": "AI search monitoring and optimisation"
     }
   },
   {

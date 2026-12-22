@@ -1,0 +1,114 @@
+<link rel="stylesheet" href="/ai-search.css">
+<div class="ais">
+<section class="ais-hero">
+  <div class="container ais-pair">
+    <div>
+      <div class="ais-tag"><span aria-hidden="true">✦</span> AI search visibility for clinics</div>
+      <h1>Does ChatGPT recommend <em>your clinic?</em></h1>
+      <p>Find out which clinics patients see when they ask AI about treatment nearby. We track who gets mentioned and improve the pages patients rely on to choose you.</p>
+      <a class="btn" href="#enquire">Ask about AI visibility <span aria-hidden="true">↗</span></a>
+      <small><strong>€249/month</strong> with an existing clinic retainer</small>
+    </div>
+    <div class="ais-panel">
+      <div class="ais-top"><strong>Visibility report</strong><span>Sample data</span></div>
+      <div class="ais-tabs" role="group" aria-label="Choose a sample AI platform">
+        <button type="button" aria-pressed="true">ChatGPT</button>
+        <button type="button" aria-pressed="false">Gemini</button>
+        <button type="button" aria-pressed="false">Perplexity</button>
+      </div>
+      <div class="ais-query"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>Who offers shockwave therapy in Cork?</div>
+      <div aria-live="polite" aria-atomic="true">
+        <div class="ais-caption">Mentions in 10 sample answers</div>
+        <div class="ais-bar">Your clinic <i style="--score:30%"></i><b>3/10</b></div>
+        <div class="ais-bar">Clinic A <i style="--score:80%"></i><b>8/10</b></div>
+        <div class="ais-bar">Clinic B <i style="--score:50%"></i><b>5/10</b></div>
+        <div class="ais-tip"><strong>Suggested action</strong> <span>Make it clear which Cork location offers shockwave therapy on the treatment page.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section container ais-work">
+  <div class="ais-tag">What’s included each month</div>
+  <h2>From a patient’s question to a better treatment page</h2>
+  <div class="ais-steps">
+    <div><svg viewBox="0 0 64 64" aria-hidden="true">
+      <defs><linearGradient id="pin" x2="0.35" y2="1"><stop stop-color="#6df2cb"/><stop offset="1" stop-color="#009e80"/></linearGradient></defs>
+      <path fill="white" d="M13 21h29q6 0 6 6v13q0 6-6 6H24l-10 8v-8q-7 0-7-6V27q0-6 6-6Z"/>
+      <path d="M15 30h12m-12 7h8"/>
+      <path fill="url(#pin)" d="M43 40S30 27 30 18a13 13 0 1 1 26 0c0 9-13 22-13 22Z"/>
+      <circle cx="43" cy="18" r="5" fill="white"/>
+    </svg>
+    <h3>Track local questions</h3><p>We agree on the treatments and towns you want to be found for, then repeat those searches in ChatGPT, Gemini and Perplexity.</p></div>
+    <div><svg viewBox="0 0 64 64" aria-hidden="true">
+      <defs><linearGradient id="bars" x2="0.35" y2="1"><stop stop-color="#6df2cb"/><stop offset="1" stop-color="#009e80"/></linearGradient></defs>
+      <rect x="6" y="12" width="46" height="38" rx="6" fill="white"/>
+      <path d="M7 22h25M13 17h1m5 0h1"/>
+      <path fill="url(#bars)" d="M13 43v-8h6v8Zm11 0V29h6v14Zm11 0V25h6v18Z"/>
+      <circle cx="44" cy="19" r="13" fill="url(#bars)"/>
+      <path stroke="white" stroke-width="3" d="m38 19 4 4 8-8"/>
+    </svg>
+    <h3>See who gets mentioned</h3><p>Your monthly report compares your clinic with nearby providers. We check the sources linked in answers and flag missing or outdated information.</p></div>
+    <div><svg viewBox="0 0 64 64" aria-hidden="true">
+      <defs><linearGradient id="pen" x2="0.35" y2="1"><stop stop-color="#6df2cb"/><stop offset="1" stop-color="#009e80"/></linearGradient></defs>
+      <path fill="white" d="M16 7h19l10 10v33q0 5-5 5H16q-5 0-5-5V12q0-5 5-5Z"/>
+      <path fill="#a2f5df" d="M34 7v11h11Z"/>
+      <path d="M19 18h7m-7 8h13m-13 8h7"/>
+      <path fill="url(#pen)" d="m28 47 2-10 21-21q2-2 4 0l4 4q2 2 0 4L38 45Z"/>
+      <path fill="white" d="m30 37 8 8-10 2Z"/><path d="m47 20 8 8"/>
+    </svg>
+    <h3>Improve your pages</h3><p>We clarify which treatments each location offers, update structured data and check that listings match your website. Next month we repeat the checks.</p></div>
+  </div>
+</section>
+<section id="enquire">
+  <div class="container ais-pair section">
+    <div>
+      <div class="ais-tag">Monthly retainer add-on</div>
+      <h2>Which treatment would you like to be found for?</h2>
+      <p>Tell us the service and location you want to focus on. We’ll suggest questions to track and confirm what’s covered before you decide.</p>
+      <div class="ais-price">€249 <small>per month</small></div>
+      <p>Available to existing clinic clients. New here? <a href="/clinic-check/">Start with a free website check</a>.</p>
+    </div>
+<form class="lead-form" method="post" action="/api/submit" data-lead-form>
+  <input type="hidden" name="form-name" value="contact">
+  <div class="hp" aria-hidden="true">
+    <label for="contact-hp">Leave this field empty</label>
+    <input id="contact-hp" type="text" name="company-website" tabindex="-1" autocomplete="off">
+  </div>
+  <div class="field-row">
+    <div class="field">
+      <label for="contact-name">Your name <span class="req" aria-hidden="true">*</span></label>
+      <input id="contact-name" type="text" name="name" autocomplete="name" required>
+    </div>
+    <div class="field">
+      <label for="contact-clinic">Clinic name <span class="req" aria-hidden="true">*</span></label>
+      <input id="contact-clinic" type="text" name="clinic" autocomplete="organization" required>
+    </div>
+  </div>
+  <div class="field-row">
+    <div class="field">
+      <label for="contact-email">Email <span class="req" aria-hidden="true">*</span></label>
+      <input id="contact-email" type="email" name="email" autocomplete="email" required>
+    </div>
+    <div class="field">
+      <label for="contact-phone">Phone</label>
+      <input id="contact-phone" type="tel" name="phone" autocomplete="tel">
+    </div>
+  </div>
+  <div class="field">
+    <label for="contact-message">Treatment and location (optional)</label>
+    <textarea id="contact-message" name="message" rows="3" placeholder="e.g. Sports injury physiotherapy in Galway"></textarea>
+  </div>
+  <button class="btn btn-primary btn-block" type="submit">Request AI visibility details</button>
+  <p class="form-note">Please leave out patient information. We use these details only to reply to you. See our <a href="/privacy/">privacy notice</a>.</p>
+<input type="hidden" name="problem" value="AI search visibility add-on">
+</form>
+  </div>
+</section>
+<section class="section container ais-faq">
+  <h2>Questions from clinic owners</h2>
+  <details><summary>Can you guarantee a recommendation?</summary><p>No. Answers vary by platform, location and how a question is phrased. We record mentions and links for the questions we test. Those counts can’t tell us how many patients saw your clinic or booked.</p></details>
+  <details><summary>How is this different from local SEO?</summary><p><a href="/services/local-seo/">Local SEO</a> helps people find your clinic in search results and maps. This add-on tracks which clinics AI tools name in their answers and which websites they cite. That gives us specific gaps to address in your existing SEO work.</p></details>
+  <details><summary>Do you need access to patient records?</summary><p>No. We use public information about your clinic and example questions about your services. We don’t need patient names, health histories or booking records.</p></details>
+</section>
+</div>
+<script src="/ai-search.js" defer></script>
