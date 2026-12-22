@@ -4,7 +4,7 @@
 .ais-hero:before {content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(#fff1 1px,transparent 1px),linear-gradient(90deg,#fff1 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(90deg,transparent 25%,black)}
 .ais-caption {font:700 .77rem/1.6 var(--sans);text-transform:uppercase;letter-spacing:.11em;margin-bottom:18px;color:var(--muted)}
 .ais h1 em {color:#81efcd;font-style:normal}
-.ais h1 {color:white;font-size:clamp(2.55rem,5.25vw,4.7rem);line-height:1.03;letter-spacing:-.043em;margin-bottom:24px}
+.ais h1 {color:white;font-size:clamp(2.55rem,5.25vw,4.7rem);line-height:1.03;letter-spacing:-.025em;margin-bottom:24px}
 .ais h1 em {display:block}
 .ais-hero p {color:#e7e7e7;font-size:1.13rem;max-width:49ch;margin-bottom:30px}
 .ais-hero .btn {background:#81efcd;color:#103530;border-radius:9px;gap:20px}
@@ -27,7 +27,7 @@
 .ais-caption + .ais-bar i:before {background:#10a17e}
 .ais-tip {margin-top:22px;padding:15px 18px;border-radius:10px;background:#eff9f6;line-height:1.55;color:#245449}
 .ais-tip strong {display:block;color:#09644d;margin-bottom:3px}
-.ais h2 {max-width:28ch;font-size:clamp(2rem,3.3vw,3rem);letter-spacing:-.035em}
+.ais h2 {max-width:28ch;font-size:clamp(2rem,3.3vw,3rem);letter-spacing:-.02em}
 .ais-steps {align-items:start;margin-top:40px}
 .ais-steps svg {width:76px;height:76px;padding:9px;color:#3c3c3c;stroke-width:2.4;background:linear-gradient(145deg,#eefdf9,#c8f4e8);border:1px solid #b5ebdc;border-radius:20px;margin-bottom:16px;box-shadow:inset 0 2px 2px #fff,0 5px 12px #1050440c}
 .ais-steps p,.ais-faq p {color:var(--muted);margin:0}
