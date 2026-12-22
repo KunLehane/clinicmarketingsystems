@@ -7,7 +7,7 @@ const route = '/case-studies/physio-rooms-cork/';
 
 test('existing clinic case studies retain their routes and verified identities', async () => {
   const magic = await read('dist/case-studies/magic-hands-jimmy/index.html');
-  assert.match(magic, /Case study · Dublin 15/);
+  assert.match(magic, /manual therapy practice in Dublin 15/);
   assert.match(magic, /href="https:\/\/magichands\.ie\/"/);
   assert.doesNotMatch(magic, /Cork/);
   const neuro = await read('dist/case-studies/neuro-pain-clinic/index.html');
